@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&family=Nunito:wght@400;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 46 52% 92%;
+    --foreground: 0 0% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+
+    --primary: 145 64% 29%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 140 47% 93%;
+    --secondary-foreground: 0 0% 10%;
+
+    --muted: 46 30% 88%;
+    --muted-foreground: 0 0% 40%;
+
+    --accent: 44 90% 61%;
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 65% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 140 30% 82%;
+    --input: 53 100% 95%;
+    --ring: 145 64% 29%;
+
+    --radius: 0.75rem;
+
+    /* Brand tokens */
+    --green-brand: 145 64% 29%;
+    --green-dark: 148 69% 19%;
+    --green-mid: 141 56% 41%;
+    --green-light: 140 47% 93%;
+    --green-border: 140 38% 80%;
+    --yellow: 44 90% 61%;
+    --yellow-light: 53 100% 95%;
+    --yellow-dark: 46 100% 45%;
+    --orange: 24 100% 45%;
+    --orange-light: 30 100% 95%;
+    --purple: 260 52% 51%;
+    --purple-light: 260 60% 96%;
+    --red: 0 65% 51%;
+    --red-light: 0 100% 95%;
+    --page-bg: 46 52% 92%;
+    --text-1: 0 0% 10%;
+    --text-2: 0 0% 27%;
+    --text-3: 0 0% 40%;
+
+    --sidebar-background: 240 20% 10%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 145 64% 29%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 10% 16%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 240 10% 20%;
+    --sidebar-ring: 145 64% 29%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-nunito;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+@layer components {
+  .hover-scale {
+    @apply transition-transform duration-200 hover:scale-105;
+  }
+  .card-warm {
+    @apply bg-card rounded-2xl border border-border shadow-sm;
+  }
+  .btn-brand {
+    @apply bg-primary text-primary-foreground font-poppins font-bold rounded-xl px-6 py-3 hover:opacity-90 transition-opacity;
+  }
+  .btn-gold {
+    @apply bg-accent text-accent-foreground font-poppins font-bold rounded-xl px-6 py-3 hover:opacity-90 transition-opacity;
+  }
+  .input-warm {
+    @apply bg-yellow-light border border-green-border rounded-xl px-4 py-3 text-text-1 placeholder:text-text-3 focus:outline-none focus:ring-2 focus:ring-primary/30;
+  }
+}
